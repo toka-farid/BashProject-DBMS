@@ -1,30 +1,26 @@
-# Bash Shell Script Database Management System (DBMS) :floppy_disk: :computer:
+# Bash DBMS — Database Management System in Bash
 
-Welcome to the Bash Shell Script Database Management System (DBMS)! This project is a simple, yet powerful DBMS implemented using Bash Shell Scripting. 
+An interactive, menu-driven database management system built entirely with Bash shell scripts on Linux.
 
-## Table of Contents :open_book:
-- Introduction
-- Features
-- Installation
-- Usage
-- Contributing
+## Tech stack
 
-## Introduction :bulb:
-This DBMS is designed to provide a simple and intuitive interface for managing databases directly from your terminal. It's perfect for small projects, learning purposes, or simply managing data without the overhead of a full-fledged DBMS.
+Bash · Linux shell scripting
 
-## Features :sparkles:
-- Create, delete, and manage databases.
-- Create, delete, and modify tables within databases.
-- Insert, update, delete, and select data from tables.
-- And much more!
+## Features
 
-## Installation :wrench:
-1. Clone this repository to your local machine.
-2. Navigate to the directory containing the script.
-3. Run the script using the command `./dbms.sh`.
+- Create, list, connect to and delete databases
+- Create, list and drop tables
+- Insert, select, update and delete rows
 
-## Usage :computer:
-Detailed usage instructions will be provided when you run the script. The script will guide you through the process of managing your databases.
+Each operation is a standalone script (for example `createDB.sh`, `createTable.sh`, `insertTable.sh`), driven from the main menus in `DBMainMenu.sh` and `TablesMainMenu.sh`. Data is stored under the `databases/` directory.
 
-## Contributing :handshake:
-Contributions are welcome! Please read the contributing guidelines before getting started.
+## Getting started
+
+```bash
+git clone https://github.com/toka-farid/BashProject-DBMS.git
+cd BashProject-DBMS
+chmod +x *.sh
+./DBMainMenu.sh
+```
+
+Follow the on-screen menus to manage databases and tables from the terminal.
